@@ -1,0 +1,9 @@
+{
+  "TaskName": "Asana",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1401.78,
+  "RecordingType": "continuous"
+}

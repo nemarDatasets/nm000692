@@ -1,0 +1,30 @@
+{
+  "Name": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Goodrick, Michelle",
+    "Guevara, Edgar"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.11098997",
+    "https://zenodo.org/doi/10.5281/zenodo.11098996",
+    "https://doi.org/10.1159/000545381"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "f39c2bb7ec",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.11098997",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.11098996"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1159/000545381)."
+}
