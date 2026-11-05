@@ -1,0 +1,2026 @@
+{
+ "cid": "zenodo:11098996",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/11098996",
+ "time": "2026-11-04T13:55:10Z",
+ "recordings": [
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34966,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "76665d0659d66225",
+   "duration_s": 1398.64,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 49,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/01_Yoga_Asana_fNIRS/Asana_1.snirf",
+   "size": 22143924
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9033,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "672b2fb8e91d27af",
+   "duration_s": 361.32,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/01_Yoga_Asana_fNIRS/RestingState1_1.snirf",
+   "size": 6563196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9033,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "672b2fb8e91d27af",
+   "duration_s": 361.32,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/01_Yoga_Asana_fNIRS/RestingState1_2.snirf",
+   "size": 6563196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35076,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "beb34755f94fa16f",
+   "duration_s": 1403.04,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 49,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/02_Yoga_Asana_fNIRS/Asana_2.snirf",
+   "size": 22209924
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9004,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "1f11a89ceed6ecdb",
+   "duration_s": 360.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/02_Yoga_Asana_fNIRS/Resting State 1_2.snirf",
+   "size": 6545796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8991,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "5fd44cf108d6726f",
+   "duration_s": 359.64,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/02_Yoga_Asana_fNIRS/Resting State 2_2.snirf",
+   "size": 6537996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9004,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "9678ddd3460e1225",
+   "duration_s": 360.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/03_Yoga_Asana_fNIRS/Resting State 1_3.snirf",
+   "size": 6545796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18034,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "b8f298b150a94652",
+   "duration_s": 360.68,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/03_Yoga_Asana_fNIRS/Resting State 2_3.snirf",
+   "size": 11963796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35075,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "97aafdf9dbcdc532",
+   "duration_s": 1403.0,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/03_Yoga_Asana_fNIRS/Yoga Asana_3.snirf",
+   "size": 22209300
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 17985,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "aa46574caf49014d",
+   "duration_s": 359.7,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/04_Yoga_Asana_fNIRS/Resting State 2_4.snirf",
+   "size": 11934396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 22219,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "79d6a2ac5c9513cd",
+   "duration_s": 444.38,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/04_Yoga_Asana_fNIRS/Resting State1_4.snirf",
+   "size": 14474796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35052,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "df6e890e58408877",
+   "duration_s": 1402.08,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 49,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/04_Yoga_Asana_fNIRS/Yoga Asana_4.snirf",
+   "size": 22195524
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34731,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "ff5e3121bb324561",
+   "duration_s": 1389.24,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 47,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/05_Yoga_Asana_fNIRS/Asana_5.snirf",
+   "size": 22002876
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9501,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "0d71b5748c433df3",
+   "duration_s": 380.04,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/05_Yoga_Asana_fNIRS/Resting State1_5.snirf",
+   "size": 6843996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9015,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "1d967716a5710a5d",
+   "duration_s": 360.6,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/05_Yoga_Asana_fNIRS/Resting State2_5.snirf",
+   "size": 6552396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 69950,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "8cdb4a17da64a5c4",
+   "duration_s": 1399.0,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/06_Yoga_Asana_fNIRS/Asana_6.snirf",
+   "size": 43134300
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9763,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "451f3a6facb1298b",
+   "duration_s": 390.52,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/06_Yoga_Asana_fNIRS/RestingState1_6.snirf",
+   "size": 7001196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18005,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "e516af5c0ff4a798",
+   "duration_s": 360.1,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/06_Yoga_Asana_fNIRS/RestingState2_6.snirf",
+   "size": 11946396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35134,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "499236dccb54b067",
+   "duration_s": 1405.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 49,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/07_Yoga_Asana_fNIRS/Asana_7.snirf",
+   "size": 22244724
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9005,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "5dd25221ab0ef4f6",
+   "duration_s": 360.2,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/07_Yoga_Asana_fNIRS/RestingState1_7.snirf",
+   "size": 6546396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8990,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "e11ff09a937726db",
+   "duration_s": 359.6,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/07_Yoga_Asana_fNIRS/RestingState2_7.snirf",
+   "size": 6537396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35047,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "2518c196b0a6e722",
+   "duration_s": 1401.88,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/09_Yoga_Asana_fNIRS/Asana_9.snirf",
+   "size": 22192500
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9043,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "e847bbf76ce5e9e6",
+   "duration_s": 361.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/09_Yoga_Asana_fNIRS/RestingState1_9.snirf",
+   "size": 6569196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9028,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "e7f95f036024975d",
+   "duration_s": 361.12,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/09_Yoga_Asana_fNIRS/RestingState2_9.snirf",
+   "size": 6560196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 69900,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "8e93f7d56f9881d8",
+   "duration_s": 1398.0,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 49,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/10_Yoga_Asana_fNIRS/Asana_10.snirf",
+   "size": 43104324
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9003,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "9752dcada9e5cee6",
+   "duration_s": 360.12,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/10_Yoga_Asana_fNIRS/RestingState1_10.snirf",
+   "size": 6545196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18034,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "290a89517541ccef",
+   "duration_s": 360.68,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/10_Yoga_Asana_fNIRS/RestingState2_10.snirf",
+   "size": 11963796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 70171,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "78a75282c8d3015a",
+   "duration_s": 1403.42,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/11_Yoga_Asana_fNIRS/Asana_11.snirf",
+   "size": 43266900
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9008,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "ee0adfb6846b1f86",
+   "duration_s": 360.32,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/11_Yoga_Asana_fNIRS/RestingState1_11.snirf",
+   "size": 6548196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8998,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "8fc873317068a327",
+   "duration_s": 359.92,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/11_Yoga_Asana_fNIRS/RestingState2_11.snirf",
+   "size": 6542196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34711,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "fa9472f7531ce7bb",
+   "duration_s": 1388.44,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/12_Yoga_Asana_fNIRS/Asana_12.snirf",
+   "size": 21990900
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9004,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "3d865d3a49bd3eeb",
+   "duration_s": 360.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/12_Yoga_Asana_fNIRS/RestingState1_12.snirf",
+   "size": 6545796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9012,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "8b396757cdcd2b5b",
+   "duration_s": 360.48,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/12_Yoga_Asana_fNIRS/RestingState2_12.snirf",
+   "size": 6550596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34684,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "093e16e69a80ca79",
+   "duration_s": 1387.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/13_Yoga_Asana_fNIRS/Asana_13.snirf",
+   "size": 21974700
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8992,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "25e890211d8cc7aa",
+   "duration_s": 359.68,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/13_Yoga_Asana_fNIRS/RestingState1_13.snirf",
+   "size": 6538596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18012,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "d3393de737fe1920",
+   "duration_s": 360.24,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/13_Yoga_Asana_fNIRS/RestingState2_13.snirf",
+   "size": 11950596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34989,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "32030dede6bbff97",
+   "duration_s": 1399.56,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 49,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/14_Yoga_Asana_fNIRS/Asana_14.snirf",
+   "size": 22157724
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8998,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "9e6bfe82d6cf7215",
+   "duration_s": 359.92,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/14_Yoga_Asana_fNIRS/RestingState1_14.snirf",
+   "size": 6542196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8986,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "101a64f34172fe54",
+   "duration_s": 359.44,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/14_Yoga_Asana_fNIRS/RestingState2_14.snirf",
+   "size": 6534996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35122,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "9a6ce4a863fe700f",
+   "duration_s": 1404.88,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/16_Yoga_Asana_fNIRS/Asana_16.snirf",
+   "size": 22237500
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9026,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "8039e33dc02592cf",
+   "duration_s": 361.04,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/16_Yoga_Asana_fNIRS/RestingState1_16.snirf",
+   "size": 6558996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8994,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "622fa2f3f2b7698e",
+   "duration_s": 359.76,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/16_Yoga_Asana_fNIRS/RestingState2_16.snirf",
+   "size": 6539796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 69973,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "8ed95c5952102336",
+   "duration_s": 1399.46,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/17_Yoga_Asana_fNIRS/Asana_17.snirf",
+   "size": 43148100
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9043,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "567f54d36de27f13",
+   "duration_s": 361.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/17_Yoga_Asana_fNIRS/RestingState1_17.snirf",
+   "size": 6569196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18014,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "e936764ea18aa801",
+   "duration_s": 360.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/17_Yoga_Asana_fNIRS/RestingState2_17.snirf",
+   "size": 11951796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 70089,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "ff55df5be9d99b5b",
+   "duration_s": 1401.78,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/18_Yoga_Asana_fNIRS/Asana_18.snirf",
+   "size": 43217700
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9004,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "fca8ecd1466960f1",
+   "duration_s": 360.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/18_Yoga_Asana_fNIRS/RestingState1_18.snirf",
+   "size": 6545796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18027,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "8ac4db1bceb7a59e",
+   "duration_s": 360.54,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/18_Yoga_Asana_fNIRS/RestingState2_18.snirf",
+   "size": 11959596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34977,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "b935f613a9391617",
+   "duration_s": 1399.08,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/19_Yoga_Asana_fNIRS/Asana_19.snirf",
+   "size": 22150500
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9032,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "48b19f6fd4e2c2b7",
+   "duration_s": 361.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/19_Yoga_Asana_fNIRS/RestingState1_19.snirf",
+   "size": 6562596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 17985,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "8571278e58da365c",
+   "duration_s": 359.7,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/19_Yoga_Asana_fNIRS/RestingState2_19.snirf",
+   "size": 11934396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 70079,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "0d7c0a074cba4a3c",
+   "duration_s": 1401.58,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/20_Yoga_Asana_fNIRS/Asana_20.snirf",
+   "size": 43211700
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8993,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "dd2a53cf42e6db50",
+   "duration_s": 359.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/20_Yoga_Asana_fNIRS/RestingState1_20.snirf",
+   "size": 6539196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18007,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "e827fed44b31fbe4",
+   "duration_s": 360.14,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/20_Yoga_Asana_fNIRS/RestingState2_20.snirf",
+   "size": 11947596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 69927,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "ef64f79a3a002654",
+   "duration_s": 1398.54,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/21_Yoga_Asana_fNIRS/Asana_21.snirf",
+   "size": 43120500
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9000,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "f31a9bf864c88a71",
+   "duration_s": 360.0,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/21_Yoga_Asana_fNIRS/RestingState1_21.snirf",
+   "size": 6543396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18009,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "0b882148786d0bca",
+   "duration_s": 360.18,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/21_Yoga_Asana_fNIRS/RestingState2_21.snirf",
+   "size": 11948796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35118,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "f9f3117d917ae169",
+   "duration_s": 1404.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/22_Yoga_Asana_fNIRS/Asana_22.snirf",
+   "size": 22235100
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9004,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "50febddd5fb86a02",
+   "duration_s": 360.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/22_Yoga_Asana_fNIRS/RestingState1_22.snirf",
+   "size": 6545796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8996,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "4fcf7d944d106d28",
+   "duration_s": 359.84,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/22_Yoga_Asana_fNIRS/RestingState2_22.snirf",
+   "size": 6540996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 69921,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "92c14c1ecd5f2d44",
+   "duration_s": 1398.42,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/23_Yoga_Asana_fNIRS/Asana_23.snirf",
+   "size": 43116900
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8983,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "abdbc364d9fe72d2",
+   "duration_s": 359.32,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/23_Yoga_Asana_fNIRS/RestingState1_23.snirf",
+   "size": 6533196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18008,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "ddb5aee5130bebd9",
+   "duration_s": 360.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/23_Yoga_Asana_fNIRS/RestingState2_23.snirf",
+   "size": 11948196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34924,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "6cb92b50d6e23b98",
+   "duration_s": 1396.96,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/25_Yoga_Asana_fNIRS/Asana_25.snirf",
+   "size": 22118700
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9010,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "ee00ae08931739ee",
+   "duration_s": 360.4,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/25_Yoga_Asana_fNIRS/RestingState1_25.snirf",
+   "size": 6549396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8987,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "307b4fccd73ddc62",
+   "duration_s": 359.48,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/25_Yoga_Asana_fNIRS/RestingState2_25.snirf",
+   "size": 6535596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 69388,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "7378f47144871769",
+   "duration_s": 1387.76,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/26_Yoga_Asana_fNIRS/Asana_26.snirf",
+   "size": 42797100
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9218,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "9a0799e2d497dfec",
+   "duration_s": 368.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/26_Yoga_Asana_fNIRS/RestingState1_26.snirf",
+   "size": 6674196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 17982,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "d94bd39d4e1c5edd",
+   "duration_s": 359.64,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/26_Yoga_Asana_fNIRS/RestingState2_26.snirf",
+   "size": 11932596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34679,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "42ccbd2c95d75e85",
+   "duration_s": 1387.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/27_Yoga_Asana_fNIRS/Asana_27.snirf",
+   "size": 21971700
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18044,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "0a02afad51168054",
+   "duration_s": 360.88,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/27_Yoga_Asana_fNIRS/RestingState1_27.snirf",
+   "size": 11969796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18023,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "fdad345ddb77e6b2",
+   "duration_s": 360.46,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/27_Yoga_Asana_fNIRS/RestingState2_27.snirf",
+   "size": 11957196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 70140,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "81985705f10ddd1a",
+   "duration_s": 1402.8,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/28_Yoga_Asana_fNIRS/Asana_28.snirf",
+   "size": 43248300
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9096,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "3d135a98b62b59b9",
+   "duration_s": 363.84,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/28_Yoga_Asana_fNIRS/RestingState1_28.snirf",
+   "size": 6600996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18221,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "cd77b6241e4f116d",
+   "duration_s": 364.42,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/28_Yoga_Asana_fNIRS/RestingState2_28.snirf",
+   "size": 12075996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35126,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "ad233970743dc059",
+   "duration_s": 1405.04,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/29_Yoga_Asana_fNIRS/Asana_29.snirf",
+   "size": 22239900
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18016,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "d5339327491fe505",
+   "duration_s": 360.32,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/29_Yoga_Asana_fNIRS/RestingState1_29.snirf",
+   "size": 11952996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 18043,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "835e744bbed6441e",
+   "duration_s": 360.86,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/29_Yoga_Asana_fNIRS/RestingState2_29.snirf",
+   "size": 11969196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 69879,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "df616ec4c9ea049f",
+   "duration_s": 1397.58,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "n_events": 48,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/30_Yoga_Asana_fNIRS/Asana_30.snirf",
+   "size": 43091700
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9032,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "64fa427b22523fa9",
+   "duration_s": 361.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/30_Yoga_Asana_fNIRS/RestingState1_30.snirf",
+   "size": 6562596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 17990,
+   "n_series": 48,
+   "fs": 50.0,
+   "fp": "4ca91e9185aeb9c5",
+   "duration_s": 359.8,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Yoga_Asana_fNIRS.zip!Yoga_Asana_fNIRS/30_Yoga_Asana_fNIRS/RestingState2_30.snirf",
+   "size": 11937396
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "snirf": 81,
+  "xlsx": 1
+ },
+ "n_files": 2,
+ "bytes": 556309512,
+ "n_entries": 82,
+ "bids_dirs": [],
+ "kind_counts": {
+  "snirf": 81,
+  "generic": 1
+ },
+ "state": "measured",
+ "seconds": 14.5,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

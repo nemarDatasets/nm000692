@@ -1,0 +1,2235 @@
+{
+ "id": "zenodo_11098996",
+ "n_files": 80,
+ "checked": 80,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 34966,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 49,
+   "annotations": 49,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12815847069247738
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9033,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21166975066021346
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35076,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 49,
+   "annotations": 49,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13175958230573803
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-02_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24018854530497089
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-02_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8991,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.156158406504969
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35075,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15046686820636454
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-03_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31676465358158834
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-03_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 49.99999999999999,
+   "n_times": 18034,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2651365149481185
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35052,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 49,
+   "annotations": 49,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11579891512159833
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-04_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 22219,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21623221960885114
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-04_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 17985,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1829985659798835
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 34731,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 47,
+   "annotations": 47,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17139421264772542
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-05_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9501,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23956277039192886
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-05_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9015,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21182249551781832
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 69950,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18561542072702142
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-06_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9763,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2081526887168785
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-06_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18005,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21323382327027318
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35134,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 49,
+   "annotations": 49,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2430495067901159
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-07_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9005,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23118583468219903
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-07_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8990,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25284567073970443
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35047,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2579801462587326
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-09_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9043,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2426068810528743
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-09_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9028,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27461215069861994
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 69900,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 49,
+   "annotations": 49,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19593030834794387
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-10_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9003,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3516079246560553
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-10_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 49.99999999999999,
+   "n_times": 18034,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2876126246011511
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 70171,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17144757085258164
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-11_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 9008,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1752470631973076
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-11_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8998,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18395228272275888
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 34711,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09025569506638668
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-12_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1027068809845726
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-12_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9012,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17668905832678844
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 34684,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11909476912625087
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-13_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8992,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20783993421965838
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-13_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 49.99999999999999,
+   "n_times": 18012,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13061513383413725
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 34989,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 49,
+   "annotations": 49,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17655927827850976
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-14_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8998,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.36724081547171217
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-14_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 8986,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21739939902511068
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35122,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33631890494111905
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-16_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9026,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34702284557328367
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-16_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8994,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31204979154293705
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 69973,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.174064520833255
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-17_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9043,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1494826184181445
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-17_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18014,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20272818150911143
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 70089,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2198485008235191
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-18_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2438659102776799
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-18_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18027,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17772663651127812
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 34977,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04525753630075417
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-19_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9032,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08053583578681471
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-19_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 17985,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06141659429279387
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 70079,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18913255966011547
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-20_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8993,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19268788600510522
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-20_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18007,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24099714096289945
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 69927,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06921381611533164
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-21_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9000,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12036892249119176
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-21_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 49.99999999999999,
+   "n_times": 18009,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0838164675144359
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35118,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3932110478856934
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-22_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20003489207739028
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-22_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8996,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3037716800889432
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 69921,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13340749959926457
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-23_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 8983,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15417468748716537
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-23_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18008,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1402129519960258
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 34924,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13052359867103133
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-25_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9010,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21203610445925397
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-25_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8987,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17073055369177367
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 69388,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07128900864232453
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-26_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 9218,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08752436308493577
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-26_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 17982,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08636470201612535
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 34679,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10453789671916072
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-27_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 49.99999999999999,
+   "n_times": 18044,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16403183759344647
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-27_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18023,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1335067008310598
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 70140,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3959501523212134
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-28_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9096,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06637569578378029
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-28_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18221,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25366952450501
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35126,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021301252568844766
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-29_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18016,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03451536771522411
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-29_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 18043,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.033431994945869084
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-Asana_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.00000000000001,
+   "n_times": 69879,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34631335689573983
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-Rest_run-1_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-30_task-Rest_run-1.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9032,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3338620796606909
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-Rest_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-30_task-Rest_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 50.0,
+   "n_times": 17990,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27829720912866446
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 3840
+ },
+ "sfreqs": [
+  24.999999999999996,
+  25.0,
+  25.000000000000004,
+  49.99999999999999,
+  50.0,
+  50.00000000000001
+ ],
+ "annotations_total": 1301,
+ "verdict": "LOAD_OK",
+ "seconds": 91.7
+}

@@ -1,0 +1,16 @@
+{
+ "subject_regex": "/(\\d{2})_Yoga_Asana_fNIRS/",
+ "task_regex": "/(?:Yoga )?(Asana|Rest)[^/]*\\.snirf$",
+ "run_regex": "Resting ?State ?([12])_\\d+\\.snirf$",
+ "subjects_expected": 27,
+ "subjects_evidence": "27 subject folders in Yoga_Asana_fNIRS.zip (01-30, 08/15/24 absent); repository description 'twenty-seven healthy adults'; workbook sheet 'Demographics Volunteers' Total Sample Size 27 (census value 7 is a parse of 'twenty-seven')",
+ "paper_doi": "10.1159/000545381",
+ "known_gaps": [
+  "subject 01: the release folder holds two identical copies of the first resting-state recording (RestingState1_1 and RestingState1_2: same signal, duration and sampling rate); one is converted, and no second resting-state recording for this subject is in the release"
+ ],
+ "events_note": "trial_type A-D are the stimulus names stored in the SNIRF files; the release results workbook names the four conditions PostureA-PostureD.",
+ "participants_note": [
+  "The release workbook (ANOVA_GrpStats_HBO_Final_Results_Demographics.xlsx, not converted) gives group demographics only: 27 volunteers, 20 women and 7 men."
+ ],
+ "not_converted_note": "Task labels: Asana = Yoga Asana posture session with stimulus markers; Rest = resting-state recordings 1 and 2 (run-1, run-2), as named in the release files."
+}

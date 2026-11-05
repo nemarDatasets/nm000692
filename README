@@ -1,4 +1,4 @@
-# Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)
+# Prefrontal fNIRS during yoga asana and rest (Goodrick et al. 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -56,3 +56,10 @@ This dataset characterizes changes in the prefrontal cortex (PFC) before, during
 
 - subject 01: the release folder holds two identical copies of the first resting-state recording (RestingState1_1 and RestingState1_2: same signal, duration and sampling rate); one is converted, and no second resting-state recording for this subject is in the release.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_11098996/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1159/000545381
