@@ -1,0 +1,101 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Goodrick, Michelle": {
+      "orcid": "0000-0001-8953-4161",
+      "affiliations": [
+        {
+          "name": "Autonomous University of San Luis Potosí",
+          "identifier": "https://ror.org/000917t60",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Consejo Nacional de Ciencia y Tecnología",
+          "identifier": "https://ror.org/00aejfc65",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Guevara, Edgar": {
+      "orcid": "0000-0002-2313-2810",
+      "affiliations": [
+        {
+          "name": "Autonomous University of San Luis Potosí",
+          "identifier": "https://ror.org/000917t60",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Consejo Nacional de Ciencia y Tecnología",
+          "identifier": "https://ror.org/00aejfc65",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.11098997",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1159/000545381",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000692",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000692",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.19 GB (81 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from twenty-seven healthy adults performing four basic yoga Asanas, with resting-state recordings before and after. The dataset characterizes changes in prefrontal cortex activity and resting-state functional connectivity associated with yoga posture practice. This copy is converted to BIDS-NIRS in SNIRF format from the public Zenodo release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (757 and 843 nm) during Asana posture sessions with stimulus markers (conditions A-D) and during two resting-state recordings. Raw CW intensity data were stored in SNIRF files, with a flat 2-D probe layout.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "yoga"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "resting state functional connectivity"
+    },
+    {
+      "term": "Asana"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "285c330d2f52d5e1949501c1cf2862647138fb169d17984902bad3b4c6173b22"
+}
