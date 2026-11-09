@@ -1,0 +1,6 @@
+Repository record: Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity
+DOI: https://doi.org/10.5281/zenodo.11098997
+Journal / year: n/a 2024
+File: 10.5281_zenodo.11098997.txt: plain text of the copy at https://api.datacite.org/dois/10.5281%2Fzenodo.11098997 (n/a); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000692.meta.json (licence_of_this_copy); text record text/nm000692.txt; retrieved 2026-11-08T15:33:49Z.
+Please cite the repository record; the licence terms above apply to these files.

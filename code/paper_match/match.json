@@ -1,0 +1,119 @@
+{
+ "nm": "nm000692",
+ "written_utc": "2026-11-08T16:57:59Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000692",
+  "branch": "main",
+  "sha": "5b7af3dcfa151729a4da665b4abc6db9f28013de",
+  "commit_date": "2026-11-05T14:16:33+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:37:00Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.5281/zenodo.11098997",
+  "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.11098997",
+  "indexed_text": "text/nm000692__9.txt",
+  "kind": "repository-record",
+  "first_author": "Goodrick, Michelle",
+  "year": 2024,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000692.txt",
+  "meta": "text/nm000692.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Zenodo record of the yoga asana fNIRS dataset (the article doi 10.1159/000545381 was not fetched)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.5281/zenodo.11098997 and doi 10.1159/000545381",
+    "quote": "Measurements were conducted with twenty-seven healthy adults executing four basic Asanas for 23 minutes",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.11098997 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.11098997; record > description (Abstract), paragraph 4 of text/nm000692__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "record: 27 healthy adults; files 8, 15 and 24 removed for poor signal",
+    "deposit": "27 sub-* folders, 80 recordings"
+   },
+   {
+    "what": "task",
+    "paper": "record: four basic asanas and rest",
+    "deposit": "TaskName Rest (53) and Asana (27)"
+   },
+   {
+    "what": "authors",
+    "paper": "record creators Goodrick M, Guevara E",
+    "deposit": "same two authors"
+   }
+  ],
+  "note": "facts from the repository record only"
+ },
+ "fields": [
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex"
+    ],
+    "quote": "This dataset characterizes changes in the prefrontal cortex (PFC) before, during and after Yoga Asana",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.11098997 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.11098997; record > description (Abstract), paragraph 4 of text/nm000692__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 27,
+    "file": "sub-* folders (27); participants.tsv rows 27"
+   },
+   "paper": {
+    "value": 27,
+    "quote": "Measurements were conducted with twenty-seven healthy adults executing four basic Asanas for 23 minutes",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.11098997 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.11098997; record > description (Abstract), paragraph 4 of text/nm000692__9.txt]"
+   },
+   "verdict": "agree",
+   "note": "record also says files 8, 15 and 24 were removed for poor signal quality"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Measurements were conducted with twenty-seven healthy adults executing four basic Asanas for 23 minutes",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.11098997 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.11098997; record > description (Abstract), paragraph 4 of text/nm000692__9.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "Prefrontal fNIRS during yoga asana and rest (Goodrick et al. 2025)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

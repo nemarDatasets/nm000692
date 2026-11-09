@@ -63,3 +63,14 @@ This dataset characterizes changes in the prefrontal cortex (PFC) before, during
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1159/000545381
+
+## Paper and verification
+
+- Repository record: Goodrick, Michelle (first author) (2024). Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity. https://doi.org/10.5281/zenodo.11098997
+- Association with this dataset: no-paper (data statement: Zenodo record of the yoga asana fNIRS dataset (the article doi 10.1159/000545381 was not fetched) / deposit ReferencesAndLinks https://doi.org/1 [...]; N: record: 27 healthy adults; files 8, 15 and 24 removed for poor signal / deposit 27 sub-* folders, 80 recordings; task: record: four basic asanas and rest / deposit TaskName Rest (53) and Asana (27); authors: record creators Goodrick M, Guevara E / deposit same two authors).
+- Checked against this deposit at commit 5b7af3dcfa15 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.5281_zenodo.11098997.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (1): participants.n (27).
+- Filled in from the repository record (0): no BIDS metadata field.
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.regions (prefrontal cortex); participants.population (adults).
+- Disagrees (0): nothing.
