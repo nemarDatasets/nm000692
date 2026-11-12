@@ -1,3 +1,6 @@
+1.0.3
+  - README Known issues: the source-detector distances given by the optode positions stored in the SNIRF files, and their effect on a Beer-Lambert conversion (observed scale stated; positions, units and signals unchanged).
+
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 5b7af3dcfa15; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.5281_zenodo.11098997.txt, LICENSE.txt (CC-BY).

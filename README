@@ -74,3 +74,7 @@ This dataset characterizes changes in the prefrontal cortex (PFC) before, during
 - Filled in from the repository record (0): no BIDS metadata field.
 - Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.regions (prefrontal cortex); participants.population (adults).
 - Disagrees (0): nothing.
+
+## Known issues
+
+- Source-detector distances (OmniNIRS deposit check, 2026-11-12): the optode positions stored in the SNIRF files are the flat 2-D probe layout of the source files (see Optode positions); with their LengthUnit (mm) they give a median source-detector distance of 3 mm per recording in all 80 recordings (single channels 1-3 mm). A modified Beer-Lambert conversion that takes the distance from these positions scales HbO/HbR by the ratio of the true to the stored distance (about 10 for optodes 30 mm apart): with the stored distances (MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass) the median per-channel HbO SD is 5.49 µM. Take the source-detector distance from the release or paper instead. Positions, units and signals are kept as released.
