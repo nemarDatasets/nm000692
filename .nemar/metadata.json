@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS during yoga asana and rest (Goodrick et al. 2025)",
-  "description": "This dataset contains prefrontal cortex functional near-infrared spectroscopy (fNIRS) recordings from 27 healthy adults. Recordings were made before, during and after four basic yoga asanas (physical postures), plus two resting-state sessions. It supports analysis of how yoga posture changes prefrontal activity and resting-state functional connectivity. Data are provided as raw continuous-wave intensity in SNIRF format, organized according to BIDS-NIRS.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm) was recorded over the prefrontal cortex in 27 healthy volunteers during four yoga asanas (Asana task, with stimulus markers A-D) and two resting-state recordings (Rest, run-1 and run-2). Optode layouts are 2-D only. Data were converted to BIDS-NIRS from SNIRF files without filtering or resampling.",
+  "title": "fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during and after four basic yoga asanas, together with resting-state recordings. The dataset characterizes yoga-related changes in prefrontal activity and resting-state functional connectivity. Data are provided as raw continuous-wave SNIRF recordings (757 and 843 nm) organized in BIDS-NIRS, with stimulus events for the four postures.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm over the prefrontal cortex while participants performed four basic yoga asanas (Asana task, with stimulus markers) and two resting-state recordings. Raw intensity SNIRF files were converted to BIDS without filtering or resampling. Probe layouts are 2-D only.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -57,7 +57,7 @@
       "term": "asana"
     },
     {
-      "term": "SNIRF"
+      "term": "healthy adults"
     }
   ],
   "related_identifiers": [
@@ -80,6 +80,11 @@
       "identifier": "https://nemar.org/dataset/nm000692",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.11098996",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -102,5 +107,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "ed0c7a7157a505590322a3fde16fc7522fbaf257877b4b88c2dfacf1b4afc7f5"
+  "source_hash": "4e41a27ec706589007808fefff4bb764f2f0ffa22372d4a06ccad238bed4a940"
 }
