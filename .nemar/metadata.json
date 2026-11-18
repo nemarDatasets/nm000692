@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during, and after four basic yoga asanas, along with resting-state recordings. It was converted to BIDS-NIRS from a public Zenodo release and holds raw continuous-wave intensity data (757 and 843 nm) in SNIRF format, with stimulus events marking the asana postures. The data support study of how yoga postures change prefrontal activity and resting-state functional connectivity.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with a mobile system over the prefrontal cortex. Participants performed four basic asanas (conditions A-D) in an Asana task and completed two resting-state recordings. The release holds 80 SNIRF recordings from 27 subjects, with 1301 stimulus events in total.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 27 healthy adults before, during and after four basic yoga asanas, along with resting-state recordings. Continuous-wave intensity data were acquired at 757 and 843 nm and are stored in SNIRF format organized according to BIDS-NIRS. The data support analysis of how yoga postures alter prefrontal activation and resting-state functional connectivity.",
+  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm) was recorded over the prefrontal cortex in 27 healthy adults during an Asana task with stimulus markers for four postures (A-D) and during two resting-state recordings. Raw intensity data were stored as SNIRF files and converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,7 +46,9 @@
       "term": "yoga"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "resting-state functional connectivity"
@@ -105,5 +107,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "53f47e8d01c6feb8b8dc6901eb92922e24a06300dd4c6f4ce70a651ede5c84b6"
+  "source_hash": "c4828225b26c65e5ae1830b4bfcbd49dbb5bbb9beb524c811bf78b1cc19bddd1"
 }
