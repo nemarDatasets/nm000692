@@ -26,5 +26,6 @@
       "URL": "https://zenodo.org/doi/10.5281/zenodo.11098996"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1159/000545381)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1159/000545381).",
+  "Version": "1.0.8"
 }
