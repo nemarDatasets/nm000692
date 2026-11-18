@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during and after four basic yoga asanas, along with two resting-state recordings. It characterizes changes in prefrontal activity and resting-state functional connectivity associated with yoga postures. The data are provided as raw continuous-wave SNIRF recordings converted to BIDS-NIRS.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm) was recorded over the prefrontal cortex in 27 volunteers performing four asanas (stimulus markers A-D) and two resting-state recordings. The release was converted to BIDS-NIRS with SNIRF signals left unfiltered and unaltered.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during, and after four basic yoga asanas, along with resting-state recordings. It was converted to BIDS-NIRS from a public Zenodo release and holds raw continuous-wave intensity data (757 and 843 nm) in SNIRF format, with stimulus events marking the asana postures. The data support study of how yoga postures change prefrontal activity and resting-state functional connectivity.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with a mobile system over the prefrontal cortex. Participants performed four basic asanas (conditions A-D) in an Asana task and completed two resting-state recordings. The release holds 80 SNIRF recordings from 27 subjects, with 1301 stimulus events in total.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,13 +46,13 @@
       "term": "yoga"
     },
     {
-      "term": "asana"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
       "term": "resting-state functional connectivity"
+    },
+    {
+      "term": "asana"
     },
     {
       "term": "healthy adults"
@@ -105,5 +105,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "60bcccdced59dab6ae06490dab50a729f417e338ff5f4d802c2a8bf8a353c056"
+  "source_hash": "53f47e8d01c6feb8b8dc6901eb92922e24a06300dd4c6f4ce70a651ede5c84b6"
 }
