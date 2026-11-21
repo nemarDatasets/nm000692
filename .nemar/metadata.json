@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 27 healthy adults before, during and after four basic yoga asanas, along with resting-state recordings. Continuous-wave intensity data were acquired at 757 and 843 nm and are stored in SNIRF format organized according to BIDS-NIRS. The data support analysis of how yoga postures alter prefrontal activation and resting-state functional connectivity.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm) was recorded over the prefrontal cortex in 27 healthy adults during an Asana task with stimulus markers for four postures (A-D) and during two resting-state recordings. Raw intensity data were stored as SNIRF files and converted to BIDS without filtering or resampling.",
+  "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)",
+  "description": "This fNIRS dataset characterizes changes in prefrontal cortex activity before, during and after yoga asanas (physical postures) in twenty-seven healthy adults. Participants performed four basic asanas and resting-state recordings while continuous-wave fNIRS (757 and 843 nm) was acquired. The data are provided in BIDS-NIRS format as SNIRF files with stimulus event markers.",
+  "methods_description": "Continuous-wave fNIRS recordings (wavelengths 757 and 843 nm, raw intensity) were acquired over the prefrontal cortex in 27 healthy adults during four yoga asanas (conditions A-D) and two resting-state recordings. The release was converted to BIDS-NIRS with SNIRF files, 80 recordings in total, without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -105,7 +105,8 @@
     ".tsv",
     ".txt",
     ".xlsx",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "c4828225b26c65e5ae1830b4bfcbd49dbb5bbb9beb524c811bf78b1cc19bddd1"
+  "source_hash": "be4f6005710e30162ffece3fb637295071370c499f238cc6c774e348f84198fa"
 }
