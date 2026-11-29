@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 27 healthy adults before, during and after four basic yoga asanas, plus resting-state recordings. It was designed to characterize changes in prefrontal activity and resting-state functional connectivity associated with yoga posture practice. The data are provided in BIDS-NIRS format (SNIRF) with continuous-wave intensity at 757 and 843 nm, and stimulus events marking the postures.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm) was recorded from the prefrontal cortex of 27 healthy adults during four yoga asanas (conditions A-D) and two resting-state recordings. Raw intensity data were stored in SNIRF and converted to BIDS without filtering or resampling. Optode positions are a flat 2-D layout.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 27 healthy adults, collected to characterize changes in prefrontal cortex activity before, during and after four basic yoga asanas, as well as during resting-state periods. It is a BIDS-NIRS conversion (SNIRF format) of a public Zenodo release, with 80 recordings and stimulus markers for the asana conditions. The data support analysis of how yoga postures affect prefrontal activation and resting-state functional connectivity.",
+  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm) was recorded over the prefrontal cortex in 27 healthy adults performing four basic yoga asanas (conditions A-D) and two resting-state recordings. Raw CW intensity data were stored in SNIRF files and converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,13 +51,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "resting-state functional connectivity"
+      "term": "resting state"
+    },
+    {
+      "term": "functional connectivity"
     },
     {
       "term": "asana"
-    },
-    {
-      "term": "healthy adults"
     }
   ],
   "related_identifiers": [
@@ -108,5 +108,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "25d38a761db51fb6af5b58c1b1a38f2fc420ac655980af9a976c62387d5b887e"
+  "source_hash": "86d458725da8433f45125da58e813e2fda1f398692a0f574052792b0fb8a390d"
 }
