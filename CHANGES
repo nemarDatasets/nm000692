@@ -1,37 +1,44 @@
-1.0.9
+1.0.10 2026-11-29
+  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
+  - Name is "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)" (since 2026-11-21); the earlier entries that give another Name describe names no longer in use. README title set to match.
+  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
+  - Version in dataset_description.json set to 1.0.10.
+  - No data file changed.
+
+1.0.9 2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.8
+1.0.8 2026-11-18
   - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.7
+1.0.7 2026-11-18
   - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
-1.0.6
+1.0.6 2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.5
+1.0.5 2026-11-14
   - Name changed to "fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024)" (was "Prefrontal fNIRS during yoga asana and rest (Goodrick et al. 2025)"); README title updated to match
   - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
-1.0.4
+1.0.4 2026-11-13
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.3
+1.0.3 2026-11-12
   - README Known issues: the source-detector distances given by the optode positions stored in the SNIRF files, and their effect on a Beer-Lambert conversion (observed scale stated; positions, units and signals unchanged).
 
-1.0.2
+1.0.2 2026-11-09
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 5b7af3dcfa15; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.5281_zenodo.11098997.txt, LICENSE.txt (CC-BY).
 
-1.0.1
+1.0.1 2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (2 files, 556,309,512 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot f39c2bb7ec, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to "Prefrontal fNIRS during yoga asana and rest (Goodrick et al. 2025)" (was "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)").
 
-1.0.0
-  - Initial private NEMAR copy.
+1.0.0 2026-11-05
+  - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
