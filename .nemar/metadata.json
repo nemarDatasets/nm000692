@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 27 healthy adults, collected to characterize changes in prefrontal cortex activity before, during and after four basic yoga asanas, as well as during resting-state periods. It is a BIDS-NIRS conversion (SNIRF format) of a public Zenodo release, with 80 recordings and stimulus markers for the asana conditions. The data support analysis of how yoga postures affect prefrontal activation and resting-state functional connectivity.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm) was recorded over the prefrontal cortex in 27 healthy adults performing four basic yoga asanas (conditions A-D) and two resting-state recordings. Raw CW intensity data were stored in SNIRF files and converted to BIDS without filtering or resampling.",
+  "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during and after four basic yoga asanas, along with resting-state sessions. The dataset supports analysis of yoga-related changes in prefrontal activation and resting-state functional connectivity. This is a BIDS-NIRS (SNIRF) conversion of the original Zenodo release.",
+  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm, 25 Hz sampling) was recorded over the prefrontal cortex during four yoga asana postures (stimulus markers A-D) and two resting-state recordings. Raw CW intensity data were stored in SNIRF format and converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,13 +51,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "resting state"
-    },
-    {
-      "term": "functional connectivity"
+      "term": "resting-state functional connectivity"
     },
     {
       "term": "asana"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -98,7 +98,6 @@
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -108,5 +107,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "86d458725da8433f45125da58e813e2fda1f398692a0f574052792b0fb8a390d"
+  "source_hash": "fd7f11cc2f17f71479260806fd597c01119f96518d09f91ad83369d660bbf708"
 }
