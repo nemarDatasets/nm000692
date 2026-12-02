@@ -1,4 +1,4 @@
-# Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)
+# Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity
 
 In short: fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024).
 
@@ -7,6 +7,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 ## Original description (repository metadata, shortened)
 
 This dataset characterizes changes in the prefrontal cortex (PFC) before, during and after Yoga Asana (physical postures) with the mobile neuroimaging technique of functional near-infrared spectroscopy (fNIRS). Measurements were conducted with twenty-seven healthy adults executing four basic Asanas [...]
+
+
+## Citation and contact
+
+Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity". https://zenodo.org/doi/10.5281/zenodo.11098996. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -17,6 +22,17 @@ This dataset characterizes changes in the prefrontal cortex (PFC) before, during
 - Publication year: 2024
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1159/000545381 (Yoga Asana Increases Prefrontal Cortex Activity and Reduces Resting-State Functional Connectivity) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethics Committee Institutional Review Board of the Coordinación para la Innovación y la Aplicación de la Ciencia y la Tecnología, Universidad Autónoma de San Luis Potosí (CIACYT-CEI-003).
+
+
+## At a glance
+
+- 27 participant(s); 80 SNIRF recording(s); task(s): Asana, Rest; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
