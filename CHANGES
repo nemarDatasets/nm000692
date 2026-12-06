@@ -1,3 +1,13 @@
+1.0.12 2026-12-06
+  - removed 1 redundant original source file(s) (1 x .zip) from the release tree.
+  - coarsened acquisition dates to the year in headers (80 x SNIRF MeasurementDate); signal bytes untouched, every change re-read.
+  - removed 1 redundant original source file(s) (1 x .xlsx) from the release tree.
+  - reworded 3 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - updated wording in sourcedata/README.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-12-02
   - Enrichment: Name 'Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)' -> author title.
   - Enrichment: SourceDatasets DOI bare.
@@ -9,7 +19,7 @@
 
 1.0.10 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name is "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)" (since 2026-11-21); the earlier entries that give another Name describe names no longer in use. README title set to match.
+  - Intermediate title in an earlier revision, since superseded by the current Name: Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS).
   - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
   - Version in dataset_description.json set to 1.0.10.
   - No data file changed.
@@ -28,7 +38,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.5 2026-11-14
-  - Name changed to "fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024)" (was "Prefrontal fNIRS during yoga asana and rest (Goodrick et al. 2025)"); README title updated to match
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024).
   - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
@@ -47,7 +57,7 @@
   - code/ added: converter snapshot f39c2bb7ec, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "Prefrontal fNIRS during yoga asana and rest (Goodrick et al. 2025)" (was "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)").
+  - Intermediate title in an earlier revision, since superseded by the current Name: Prefrontal fNIRS during yoga asana and rest (Goodrick et al. 2025).
 
 1.0.0 2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.

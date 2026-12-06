@@ -26,7 +26,7 @@ Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Act
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Ethics Committee Institutional Review Board of the Coordinación para la Innovación y la Aplicación de la Ciencia y la Tecnología, Universidad Autónoma de San Luis Potosí (CIACYT-CEI-003).
 
 
@@ -95,3 +95,7 @@ Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Act
 ## Known issues
 
 - Source-detector distances (OmniNIRS deposit check, 2026-11-12): the optode positions stored in the SNIRF files are the flat 2-D probe layout of the source files (see Optode positions); with their LengthUnit (mm) they give a median source-detector distance of 3 mm per recording in all 80 recordings (single channels 1-3 mm). A modified Beer-Lambert conversion that takes the distance from these positions scales HbO/HbR by the ratio of the true to the stored distance (about 10 for optodes 30 mm apart): with the stored distances (MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass) the median per-channel HbO SD is 5.49 µM. Take the source-detector distance from the release or paper instead. Positions, units and signals are kept as released.
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (1 x .xlsx) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
