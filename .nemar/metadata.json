@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during and after four basic yoga asanas, along with resting-state sessions. The dataset supports analysis of yoga-related changes in prefrontal activation and resting-state functional connectivity. This is a BIDS-NIRS (SNIRF) conversion of the original Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 757 and 843 nm, 25 Hz sampling) was recorded over the prefrontal cortex during four yoga asana postures (stimulus markers A-D) and two resting-state recordings. Raw CW intensity data were stored in SNIRF format and converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during and after four basic yoga asanas, as well as during two resting-state recordings. It is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release, with 80 recordings sampled at 25 Hz at 757 and 843 nm. The data support analysis of yoga-related changes in prefrontal activity and resting-state functional connectivity.",
+  "methods_description": "Continuous-wave fNIRS (raw intensity, wavelengths 757 and 843 nm, 25 Hz sampling) was recorded over the prefrontal cortex in 27 healthy adults during four yoga asana postures (stimulus markers A-D) and two resting-state recordings. The original SNIRF files were copied unchanged into BIDS, with only the metadata tags rewritten.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,13 +51,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "resting-state functional connectivity"
+      "term": "resting state functional connectivity"
     },
     {
       "term": "asana"
     },
     {
-      "term": "SNIRF"
+      "term": "healthy adults"
     }
   ],
   "related_identifiers": [
@@ -93,7 +93,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.71 GB (83 files)"
+    "2.89 GB (163 files)"
   ],
   "formats": [
     ".json",
@@ -103,9 +103,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".xlsx",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "fd7f11cc2f17f71479260806fd597c01119f96518d09f91ad83369d660bbf708"
+  "source_hash": "7dcad98eacbb88ec0c0a769f4c44916293f2aee74e7284c183fc926293e9ff7c"
 }
