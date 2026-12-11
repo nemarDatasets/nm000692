@@ -1,26 +1,14 @@
 # sourcedata of this NEMAR deposit
 
-## zenodo_11098996/: the original release, exactly as downloaded
+## zenodo_11098996/: upstream release manifest and screening log (source archive and workbook omitted)
 
-- Source: zenodo zenodo:11098996, DOI https://doi.org/10.5281/zenodo.11098997, URL https://zenodo.org/doi/10.5281/zenodo.11098996
+- Source: Zenodo record 11098997, DOI https://doi.org/10.5281/zenodo.11098997 (Version 1, published 2024-05-01), URL https://doi.org/10.5281/zenodo.11098997
 - Title (repository metadata): Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity
-- Retrieved: 2026-11-03T21:50:26Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Retrieved: 2026-11-03T21:50:26Z from the Zenodo API with MD5 repository checksum verification.
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 2 of 2 original files (556,309,512 of 556,309,512 bytes), same relative paths as released.
-- Checksums: zenodo_11098996/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 2}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 4 files) are not part of the release and are not included.
+- Retained in this BIDS repository: `zenodo_11098996/MANIFEST.tsv` (upstream file inventory and checksums at retrieval) and `zenodo_11098996/EXCLUDED.tsv`.
+- Omitted from this BIDS repository: the redundant upstream archive (`Yoga_Asana_fNIRS.zip`), the group-statistics spreadsheet (`ANOVA_GrpStats_HBO_Final_Results_Demographics.xlsx`), and `sourcedata/subject_map.tsv`. All original upstream files remain available at https://doi.org/10.5281/zenodo.11098997.
 
-## Privacy screen of the original files
+## paper/
 
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: zenodo_11098996/EXCLUDED.tsv.
-- Dates and times: 2 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## Paper
-
-- Not included as PDF (no_oa_pdf_location: no open-access PDF found). Citation: Yoga Asana Increases Prefrontal Cortex Activity and Reduces Resting-State Functional Connectivity, Complementary Medicine Research 2025, https://doi.org/10.1159/000545381.
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (1 x .xlsx) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+- `10.5281_zenodo.11098997.txt`: plain-text record metadata for https://doi.org/10.5281/zenodo.11098997 (`paper/LICENSE.txt`). Companion article: Yoga Asana Increases Prefrontal Cortex Activity and Reduces Resting-State Functional Connectivity, Complementary Medicine Research 2025, https://doi.org/10.1159/000545381 (PDF not included).

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during and after four basic yoga asanas, as well as during two resting-state recordings. It is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release, with 80 recordings sampled at 25 Hz at 757 and 843 nm. The data support analysis of yoga-related changes in prefrontal activity and resting-state functional connectivity.",
-  "methods_description": "Continuous-wave fNIRS (raw intensity, wavelengths 757 and 843 nm, 25 Hz sampling) was recorded over the prefrontal cortex in 27 healthy adults during four yoga asana postures (stimulus markers A-D) and two resting-state recordings. The original SNIRF files were copied unchanged into BIDS, with only the metadata tags rewritten.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during and after four basic yoga asanas, as well as during two resting-state recordings. It is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release, with 80 recordings sampled at 25 Hz (50 recordings) and 50 Hz (30 recordings) (50 recordings) and 50 Hz (30 recordings) at 757 and 843 nm. The data support analysis of yoga-related changes in prefrontal activity and resting-state functional connectivity.",
+  "methods_description": "Continuous-wave fNIRS (raw intensity, wavelengths 757 and 843 nm, 25 Hz (50 recordings) and 50 Hz (30 recordings) sampling) was recorded over the prefrontal cortex in 27 healthy adults during four yoga asana postures (stimulus markers A-D) and two resting-state recordings. The original SNIRF files were copied unchanged into BIDS, with only the metadata tags rewritten.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,11 +80,6 @@
       "identifier": "https://nemar.org/dataset/nm000692",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.11098996",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -96,6 +91,7 @@
     "2.89 GB (163 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",

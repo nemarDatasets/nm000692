@@ -1,3 +1,10 @@
+1.0.13 2026-12-11
+  - Pinned exact Zenodo version URL https://doi.org/10.5281/zenodo.11098997 (Version "1", replacing concept DOI 10.5281/zenodo.11098996) in SourceDatasets, ReferencesAndLinks, and documentation, and recorded the full verbatim EthicsApprovals sentence from Goodrick et al. (2025, doi:10.1159/000545381).
+  - Removed sourcedata/subject_map.tsv from the BIDS tree.
+  - Added .gitattributes keeping text/HTML/JSON/TSV/Markdown metadata in regular Git and added 4-file derivatives/neuralreport/ quality-control report.
+  - Reconciled README, sourcedata/README, and code/ documentation (sampling frequencies 25.0 Hz across 50 runs and 50.0 Hz across 30 runs, coarsened 2023-01-01 SNIRF MeasurementDate headers, and omitted upstream archive/workbook inventory).
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-12-06
   - removed 1 redundant original source file(s) (1 x .zip) from the release tree.
   - coarsened acquisition dates to the year in headers (80 x SNIRF MeasurementDate); signal bytes untouched, every change re-read.

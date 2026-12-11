@@ -11,13 +11,13 @@ This dataset characterizes changes in the prefrontal cortex (PFC) before, during
 
 ## Citation and contact
 
-Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity". https://zenodo.org/doi/10.5281/zenodo.11098996. This deposit is a signal-identical BIDS conversion of that release.
+Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity". https://doi.org/10.5281/zenodo.11098997. This deposit is a BIDS-NIRS (SNIRF 1.1) conversion of the raw continuous-wave fNIRS recordings from that release, preserving the original sample values, sampling rates, channel lists, and event markers.
 
 ## Source
 
 - Repository: zenodo (zenodo:11098996)
-- Dataset DOI: https://doi.org/10.5281/zenodo.11098997
-- URL: https://zenodo.org/doi/10.5281/zenodo.11098996
+- Dataset DOI: https://doi.org/10.5281/zenodo.11098997 (Version 1, published 2024-05-01) (Version 1, published 2024-05-01)
+- URL: https://doi.org/10.5281/zenodo.11098997
 - Creators (repository metadata): Goodrick, Michelle; Guevara, Edgar
 - Publication year: 2024
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
@@ -27,12 +27,12 @@ Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Act
 ## Licence and ethics status (2026-12-01)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethics Committee Institutional Review Board of the Coordinación para la Innovación y la Aplicación de la Ciencia y la Tecnología, Universidad Autónoma de San Luis Potosí (CIACYT-CEI-003).
+- Ethics approvals recorded in dataset_description.json: Experimental procedures were performed in accordance with the Declaration of Helsinki, reviewed and approved by the Coordinación para la Innovación y la Aplicación de la Ciencia y la Tecnología (CIACYT), Universidad Autónoma de San Luis Potosí Ethics Committee Institutional Review Board (CIACYT-CEI-003).
 
 
 ## At a glance
 
-- 27 participant(s); 80 SNIRF recording(s); task(s): Asana, Rest; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).
+- 27 participant(s); 80 SNIRF recording(s); task(s): Asana, Rest; device: continuous-wave fNIRS (10 sources, 8 detectors, 48 channels = 24 source-detector pairs at 757 and 843 nm); device: continuous-wave fNIRS (10 sources, 8 detectors, 48 channels = 24 source-detector pairs at 757 and 843 nm); sampling 25.0 Hz (50 recordings) and 50.0 Hz (30 recordings) (50 recordings) and 50.0 Hz (30 recordings) (raw continuous-wave intensity preserved in SNIRF 1.1; details in Conversion below).
 
 ## Contents of this copy
 
@@ -53,7 +53,7 @@ Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Act
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate coarsened to 1 January of the recording year (`2023-01-01` across all 80 SNIRF files), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 80 of 80 converted files open with mne.io.read_raw_snirf (MNE-Python).
@@ -75,7 +75,8 @@ Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Act
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/zenodo_11098996/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/zenodo_11098996/: upstream release manifest (`MANIFEST.tsv`) and screening log (`EXCLUDED.tsv`); the redundant upstream archive (`Yoga_Asana_fNIRS.zip`), group workbook (`ANOVA_GrpStats_HBO_Final_Results_Demographics.xlsx`), and `subject_map.tsv` are omitted (available at https://doi.org/10.5281/zenodo.11098997; see `sourcedata/README`).
+- derivatives/neuralreport/: 4-file NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
@@ -98,4 +99,4 @@ Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Act
 
 ## Source files not included in this release
 
-The original upstream files that the BIDS conversion was made from (1 x .xlsx) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+The original upstream archive (`Yoga_Asana_fNIRS.zip`), the group demographics/statistics workbook (`ANOVA_GrpStats_HBO_Final_Results_Demographics.xlsx`), and `sourcedata/subject_map.tsv` are omitted from this BIDS repository; only the 80 converted BIDS-NIRS recordings, metadata sidecars, conversion scripts, and `derivatives/neuralreport/` QC summary are included. The pinned upstream release is cited in `SourceDatasets` (https://doi.org/10.5281/zenodo.11098997, Version 1).
