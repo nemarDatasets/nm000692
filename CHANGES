@@ -1,4 +1,4 @@
-1.0.13 2026-12-11
+1.0.13 2026-12-12
   - Pinned exact Zenodo version URL https://doi.org/10.5281/zenodo.11098997 (Version "1", replacing concept DOI 10.5281/zenodo.11098996) in SourceDatasets, ReferencesAndLinks, and documentation, and recorded the full verbatim EthicsApprovals sentence from Goodrick et al. (2025, doi:10.1159/000545381).
   - Removed sourcedata/subject_map.tsv from the BIDS tree.
   - Added .gitattributes keeping text/HTML/JSON/TSV/Markdown metadata in regular Git and added 4-file derivatives/neuralreport/ quality-control report.
