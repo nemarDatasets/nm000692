@@ -1,7 +1,7 @@
 # Plain text of the repository record: Goodrick, Michelle (first author) (2024). Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity. https://doi.org/10.5281/zenodo.11098997
-# Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.11098997 (version n/a), retrieved 2026-11-08T15:33:49Z; source sha256 fea4a47afe6e5a341623470f531c8d5108dbb6fd8f63111cdaf2cf3a5a28002c.
+# Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.11098997 (version n/a), retrieved retrieval dateT15:33:49Z; source sha256 fea4a47afe6e5a341623470f531c8d5108dbb6fd8f63111cdaf2cf3a5a28002c.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the metadata extraction process (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## record
 

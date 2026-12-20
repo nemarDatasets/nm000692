@@ -24,8 +24,8 @@ from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, '/work/py')
-sys.path.insert(0, os.path.join(os.environ.get('R5', '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'), 'papers', 'pylib'))  # vendored pypdf (pure python)
+sys.path.insert(0, '<PATH_TO_WORK>/py')
+sys.path.insert(0, os.path.join(os.environ.get('R5', '<PATH_TO_DATA>/conversion_support-20261103'), 'papers', 'pylib'))  # vendored pypdf (pure python)
 from common import CACHE, STATS, WORK, http, jget, log  # noqa: E402
 from papers_lib import (CENSUS, P, R5, author_overlap, clean_doi, is_data_doi, is_preprint_doi, jl, read_rows,  # noqa: E402
                         reconstruct_abstract, split_creators, title_sim, write_csv, DATA_JOURNALS)
@@ -34,7 +34,7 @@ import papers_extract as PX  # noqa: E402
 JOB = os.environ.get('JOB_NAME', 'local')
 OUTC = os.environ.get('CENSUS_OUT', CENSUS)
 os.makedirs(OUTC, exist_ok=True)
-MAILTO = 'b.aristimunha@gmail.com'
+MAILTO = 'maintainer@example.invalid'
 FNIRS_RE = re.compile(r'fnirs|f-nirs|near[- ]infrared|\bnirs\b|optical topograph|diffuse optical|hemodynamic|haemodynamic|hyperscanning', re.I)
 
 STRONG_REL = re.compile(r'issupplementto|isdescribedby|isreferencedby|iscitedby|is-supplement|issupplementedby|article_doi|osf preprint|'
@@ -472,7 +472,7 @@ def get_fulltext(paper):
                 if os.path.exists(pc):
                     data = open(pc, 'rb').read()
                 else:
-                    req = urllib.request.Request(u, headers={'User-Agent': 'eegdash-fnirs500/0.1 (mailto:%s)' % MAILTO})
+                    req = urllib.request.Request(u, headers={'User-Agent': 'eegdash-conversion_support/0.1 (mailto:%s)' % MAILTO})
                     time.sleep(1.0)
                     data = urllib.request.urlopen(req, timeout=40).read(40_000_000)
                     if data[:4] == b'%PDF':
@@ -768,7 +768,7 @@ def write_md(rows, out, lrows, S, conf, ev, by):
     bc = S['top_by_conf']
     a('# fNIRS census: dataset -> paper links')
     a('')
-    a(f"Built {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())} by scripts/fnirs500/papers_link.py (branch fnirs-papers). Rows: {S['rows']}.")
+    a(f"Built {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())} by scripts/conversion_support/papers_link.py (branch fnirs-papers). Rows: {S['rows']}.")
     a('Files: `paper_links.csv` (every scored link: top + alternates, route, evidence, confidence, version), '
       '`fnirs_datasets_papers.csv` (census table + best link + *_paper values with provenance + conflicts), `papers_summary.json`.')
     a('')

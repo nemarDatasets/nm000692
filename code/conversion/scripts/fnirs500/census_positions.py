@@ -31,7 +31,7 @@ import open_containers as oc  # noqa: E402
 import census as C  # noqa: E402
 
 np = oc.np
-CODE_TAG = 'positions-2026-11-04a'
+CODE_TAG = 'positions-curation timestampa'
 TMP = os.environ.get('OPEN_TMP') or tempfile.gettempdir()
 RECORD_BUDGET = int(os.environ.get('POS_RECORD_BUDGET', '1500'))   # seconds per record before we stop opening files
 MAX_EXTRACT = 2_000_000_000                                         # do not extract members above this to sample them

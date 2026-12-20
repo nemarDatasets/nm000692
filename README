@@ -1,102 +1,51 @@
 # Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity
 
-In short: fNIRS prefrontal responses during yoga asanas and rest in healthy adults (Goodrick and Guevara 2024).
+This BIDS-NIRS conversion contains continuous-wave fNIRS recordings from 27 healthy adults during Yoga Asana and resting-state tasks. It preserves the released signal values, sampling rates, channel lists, and event markers.
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Citation and source
 
-## Original description (repository metadata, shortened)
+Goodrick, Michelle, and Guevara, Edgar. “Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity.” https://doi.org/10.1159/000545381
 
-This dataset characterizes changes in the prefrontal cortex (PFC) before, during and after Yoga Asana (physical postures) with the mobile neuroimaging technique of functional near-infrared spectroscopy (fNIRS). Measurements were conducted with twenty-seven healthy adults executing four basic Asanas [...]
+Source release: Zenodo record 11098997, https://doi.org/10.5281/zenodo.11098997 (version 1, published 2024-05-01). The source and this conversion are licensed CC-BY-4.0.
 
+## Dataset summary
 
-## Citation and contact
+- Participants: 27 subjects listed in `participants.tsv`; no sessions are present.
+- Recordings: 80 SNIRF recordings: 27 Asana recordings and 53 Rest recordings.
+- Channel counts: every recording has 48 channels (`channel_counts=48` for 80/80 recordings).
+- Sampling rates: 25.0 Hz for 50 recordings and 50.0 Hz for 30 recordings.
+- Device: continuous-wave fNIRS with 10 sources, 8 detectors, and 48 channels (24 source-detector pairs) at 757 and 843 nm.
+- Signals: raw continuous-wave intensity; no filtering, resampling, cropping, or rescaling was applied.
+- Events: 1,301 events across the recordings with stimulus labels A, B, C, and D.
 
-Goodrick, Michelle, Guevara, Edgar. "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity". https://doi.org/10.5281/zenodo.11098997. This deposit is a BIDS-NIRS (SNIRF 1.1) conversion of the raw continuous-wave fNIRS recordings from that release, preserving the original sample values, sampling rates, channel lists, and event markers.
+## Participants and ethics
 
-## Source
+`participants.tsv` contains only `participant_id`; the source provides group-level demographics rather than per-subject demographic data. The source release reports 27 volunteers, 20 women, and 7 men.
 
-- Repository: zenodo (zenodo:11098996)
-- Dataset DOI: https://doi.org/10.5281/zenodo.11098997 (Version 1, published 2024-05-01) (Version 1, published 2024-05-01)
-- URL: https://doi.org/10.5281/zenodo.11098997
-- Creators (repository metadata): Goodrick, Michelle; Guevara, Edgar
-- Publication year: 2024
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1159/000545381 (Yoga Asana Increases Prefrontal Cortex Activity and Reduces Resting-State Functional Connectivity) [dataset config (reviewed)]
+Experimental procedures were performed in accordance with the Declaration of Helsinki and were reviewed and approved by the Coordinación para la Innovación y la Aplicación de la Ciencia y la Tecnología (CIACYT), Universidad Autónoma de San Luis Potosí Ethics Committee Institutional Review Board (CIACYT-CEI-003).
 
+## Conversion notes
 
-## Licence and ethics status (2026-12-01)
+SNIRF signals, time vectors, probes, stimuli, and auxiliary groups were copied object by object. Only technical metadata needed for BIDS curation was normalized: `SubjectID` uses the BIDS label, recording dates are coarsened to `2023-01-01`, and non-technical metadata is omitted. All 80 outputs were re-read and compared with the source records; signal values, time vectors, channel lists, and events matched.
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Experimental procedures were performed in accordance with the Declaration of Helsinki, reviewed and approved by the Coordinación para la Innovación y la Aplicación de la Ciencia y la Tecnología (CIACYT), Universidad Autónoma de San Luis Potosí Ethics Committee Institutional Review Board (CIACYT-CEI-003).
-
-
-## At a glance
-
-- 27 participant(s); 80 SNIRF recording(s); task(s): Asana, Rest; device: continuous-wave fNIRS (10 sources, 8 detectors, 48 channels = 24 source-detector pairs at 757 and 843 nm); device: continuous-wave fNIRS (10 sources, 8 detectors, 48 channels = 24 source-detector pairs at 757 and 843 nm); sampling 25.0 Hz (50 recordings) and 50.0 Hz (30 recordings) (50 recordings) and 50.0 Hz (30 recordings) (raw continuous-wave intensity preserved in SNIRF 1.1; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 80 of 80 selected (snirf files in the release); subjects: 27; total duration: 15.836 h.
-- fNIRS recording files found by the census, by format: {'snirf': 81, 'listing_copies': 1}. Only the snirf files were converted.
-- 1 files hold the same data as another file (same signal fingerprint) and were converted once.
-- Other files in the release, not converted (file type: count, from the census inventory): {'xlsx': 1}. They stay available from the source repository.
-- Task labels: Asana = Yoga Asana posture session with stimulus markers; Rest = resting-state recordings 1 and 2 (run-1, run-2), as named in the release files.
-- Tasks (BIDS task labels): Asana, Rest.
-- Wavelengths (census, nm): 757; 843.
-- Signal type (census): raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3840}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 27 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
-- The release workbook (ANOVA_GrpStats_HBO_Final_Results_Demographics.xlsx, not converted) gives group demographics only: 27 volunteers, 20 women and 7 men.
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate coarsened to 1 January of the recording year (`2023-01-01` across all 80 SNIRF files), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 80 of 80 converted files open with mne.io.read_raw_snirf (MNE-Python).
+One duplicate source resting-state file for subject 01 had the same signal fingerprint as another source file. It was represented once in this repository.
 
 ## Optode positions
 
-- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (c) 2D layout only.
+The recordings contain a flat 2-D probe layout. `optodes.tsv` provides layout coordinates, not anatomical positions; the z coordinate is not available.
 
-## Events
+## Directory layout
 
-- 1301 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- trial_type A-D are the stimulus names stored in the SNIRF files; the release results workbook names the four conditions PostureA-PostureD.
-- Condition labels found by the census: A; B; C; D.
+The repository contains:
 
-## Known gaps
+- `LICENSE`, `README`, `CHANGES`, `dataset_description.json`, `participants.tsv`, `participants.json`, and `task-Asana_events.json`.
+- `code/`, including `conversion/`, `paper_match/`, `pipeline/`, `processing/`, `qc/`, `review/`, and `summary.json`.
+- `derivatives/neuralreport/` with `dataset_description.json`, `README.md`, `summary.json`, and `report.html`.
+- `sourcedata/LICENCE-source.txt`, `sourcedata/README`, `sourcedata/paper/10.5281_zenodo.11098997.txt`, `sourcedata/paper/LICENSE.txt`, and `sourcedata/zenodo_11098996/EXCLUDED.tsv` plus `MANIFEST.tsv`.
+- `sub-*/nirs/` directories containing each subject’s `*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, events where present, `*_optodes.tsv`, and `*_coordsystem.json` files.
 
-- subject 01: the release folder holds two identical copies of the first resting-state recording (RestingState1_1 and RestingState1_2: same signal, duration and sampling rate); one is converted, and no second resting-state recording for this subject is in the release.
+The upstream archive and group-statistics workbook are not copied into this repository; they remain available from the cited source release. The source-file-to-BIDS subject mapping is likewise not distributed.
 
-## Source data, code and quality checks (version 1.0.1)
+## Quality and known limitation
 
-- sourcedata/zenodo_11098996/: upstream release manifest (`MANIFEST.tsv`) and screening log (`EXCLUDED.tsv`); the redundant upstream archive (`Yoga_Asana_fNIRS.zip`), group workbook (`ANOVA_GrpStats_HBO_Final_Results_Demographics.xlsx`), and `subject_map.tsv` are omitted (available at https://doi.org/10.5281/zenodo.11098997; see `sourcedata/README`).
-- derivatives/neuralreport/: 4-file NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1159/000545381
-
-## Paper and verification
-
-- Repository record: Goodrick, Michelle (first author) (2024). Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity. https://doi.org/10.5281/zenodo.11098997
-- Association with this dataset: no-paper (data statement: Zenodo record of the yoga asana fNIRS dataset (the article doi 10.1159/000545381 was not fetched) / deposit ReferencesAndLinks https://doi.org/1 [...]; N: record: 27 healthy adults; files 8, 15 and 24 removed for poor signal / deposit 27 sub-* folders, 80 recordings; task: record: four basic asanas and rest / deposit TaskName Rest (53) and Asana (27); authors: record creators Goodrick M, Guevara E / deposit same two authors).
-- Checked against this deposit at commit 5b7af3dcfa15 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.5281_zenodo.11098997.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (1): participants.n (27).
-- Filled in from the repository record (0): no BIDS metadata field.
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.regions (prefrontal cortex); participants.population (adults).
-- Disagrees (0): nothing.
-
-## Known issues
-
-- Source-detector distances (OmniNIRS deposit check, 2026-11-12): the optode positions stored in the SNIRF files are the flat 2-D probe layout of the source files (see Optode positions); with their LengthUnit (mm) they give a median source-detector distance of 3 mm per recording in all 80 recordings (single channels 1-3 mm). A modified Beer-Lambert conversion that takes the distance from these positions scales HbO/HbR by the ratio of the true to the stored distance (about 10 for optodes 30 mm apart): with the stored distances (MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass) the median per-channel HbO SD is 5.49 µM. Take the source-detector distance from the release or paper instead. Positions, units and signals are kept as released.
-
-## Source files not included in this release
-
-The original upstream archive (`Yoga_Asana_fNIRS.zip`), the group demographics/statistics workbook (`ANOVA_GrpStats_HBO_Final_Results_Demographics.xlsx`), and `sourcedata/subject_map.tsv` are omitted from this BIDS repository; only the 80 converted BIDS-NIRS recordings, metadata sidecars, conversion scripts, and `derivatives/neuralreport/` QC summary are included. The pinned upstream release is cited in `SourceDatasets` (https://doi.org/10.5281/zenodo.11098997, Version 1).
+All 80 recordings load as SNIRF files, and their BIDS sidecars report the measured sampling rates above. The source optode layout is a flat 2-D layout, so source-detector distances inferred from it should not be used as anatomical distances for downstream Beer-Lambert calculations; use distances reported by the source or paper instead.
