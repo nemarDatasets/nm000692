@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in 27 healthy adults before, during and after four basic yoga asanas, along with resting-state sessions. It supports analysis of yoga-related changes in prefrontal activation and resting-state functional connectivity. The data are a BIDS-NIRS (SNIRF) conversion of a public Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS recordings with 10 sources and 8 detectors (24 source-detector pairs, 48 channels) at 757 and 843 nm, sampled at 25 or 50 Hz. Participants performed four yoga asanas (stimulus markers A-D) and two resting-state recordings. Raw intensity data are stored in SNIRF 1.1 with events in events.tsv.",
+  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing Yoga Asana and resting-state tasks, converted to BIDS-NIRS from a public Zenodo release. The dataset contains 80 SNIRF recordings with 48 channels at 757 and 843 nm, along with event markers. It supports investigation of how yoga asana practice changes prefrontal cortex activity and resting-state functional connectivity.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors (48 channels, 24 source-detector pairs) at 757 and 843 nm, sampled at 25 or 50 Hz. Recordings cover Asana and resting-state tasks, with events labeled A, B, C and D. Raw intensity signals were preserved without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,13 +51,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "resting-state functional connectivity"
+      "term": "resting state"
     },
     {
-      "term": "asana"
-    },
-    {
-      "term": "healthy adults"
+      "term": "functional connectivity"
     }
   ],
   "related_identifiers": [
@@ -101,5 +98,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ae1045cac3a927554898934149953fd7cb342d556d7730682f5484848d40ab54"
+  "source_hash": "b80df8c72d21ac231dec2754da8ab4e44d369c31501f1243d49fb3036bba9817"
 }
