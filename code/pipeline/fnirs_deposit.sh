@@ -1,23 +1,23 @@
 #!/usr/bin/env bash
 # fnirs_deposit.sh = copy of nemar_conversion-20261005/harness/dep1103finish_new.sh for lane bids_nirs_conversion-1104 (dataset curation team 4 Nov 21:33 UTC:
-# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6<PATH_TO_WORK>/<ID>
+# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir RELEASE_ROOT<PATH_TO_WORK>/<ID>
 # (WID passed to the shared upload wrapper as ../../bids_nirs_conversion-20261104<PATH_TO_WORK>/<ID>), no conversion step (the tree was converted,
-# gated and reviewed before; requires R6<PATH_TO_WORK>/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
+# gated and reviewed before; requires RELEASE_ROOT<PATH_TO_WORK>/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
 # SNIRF/HDF5 privacy screen (fnirs_bids.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
-# R6/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> uploader S3 upload with sha256
+# RELEASE_ROOT/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> uploader S3 upload with sha256
 # read-back -> nemar-cli finish -> live gate post -> verify -> full sha256 read-back -> VERIFY_OK.
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
-# Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6<PATH_TO_WORK>/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
+# Usage: fnirs_deposit.sh <ID> <snapdir>   Status: RELEASE_ROOT<PATH_TO_WORK>/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
 ROOT=<PATH_TO_DATA>/nemar_conversion-20261005; cd $ROOT
-R6=<PATH_TO_DATA>/bids_nirs_conversion-20261104
-ID=$1; SNAP=$2; WID=../../bids_nirs_conversion-20261104<PATH_TO_WORK>/$ID; W=$R6<PATH_TO_WORK>/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
+RELEASE_ROOT=<PATH_TO_DATA>/bids_nirs_conversion-20261104
+ID=$1; SNAP=$2; WID=../../bids_nirs_conversion-20261104<PATH_TO_WORK>/$ID; W=$RELEASE_ROOT<PATH_TO_WORK>/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
 # fb 0during curation: own scratch dir for uploader per slot (slots of one deposit Job share /work; verify batches <PATH_TO_WORK>/mk_vb_<n> collided -> readfail)
 export MK_WORK=<PATH_TO_WORK>/mkw_$ID; mkdir -p $MK_WORK
 [ "$(readlink -f $ROOT<PATH_TO_WORK>/$WID)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
 PY=$ROOT/env/bin/python; H=$ROOT/harness
 SHORT=fnirs-$ID
-mapfile -t PL < <($PY - "$R6/plan/plan.tsv" "$ID" <<'PYP'
+mapfile -t PL < <($PY - "$RELEASE_ROOT/plan/plan.tsv" "$ID" <<'PYP'
 import csv,sys,re
 for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
     if r['id']==sys.argv[2]:
@@ -106,10 +106,10 @@ elif [ $RESUME = 0 ]; then
   $PY $H/pipeline-stagee_matstrscan.py $T > $RG/matstr.log 2>&1
   MS=$(grep -o "DISTINCT [0-9]*" $RG/matstr.log 2>/dev/null | awk '{print $2}'); MS=${MS:-x}; say "matstr: mat_files=$NMAT $(tail -1 $RG/matstr.log | cut -c1-200)"
   RT=$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['rt_all'])" 2>/dev/null)
-  PSNAP=$R6/code/$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['converter_commit'])" 2>/dev/null); [ -d "$PSNAP/scripts" ] || PSNAP=$SNAP   # privacy rules of the converter that wrote the tree
+  PSNAP=$RELEASE_ROOT/code/$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['converter_commit'])" 2>/dev/null); [ -d "$PSNAP/scripts" ] || PSNAP=$SNAP   # privacy rules of the converter that wrote the tree
   ( cd $PSNAP/scripts && $PY -m fnirs_bids.privacy $T $RG/fnirs_privacy.json --tokens $W/conv/forbidden_tokens.txt ) > $RG/fnirs_privacy.log 2>&1
   FP=$(grep -o "FNIRS_PRIVACY_FINDINGS [0-9]*" $RG/fnirs_privacy.log | awk '{print $2}'); say "fnirs privacy: $(tail -1 $RG/fnirs_privacy.log | cut -c1-200)"
-  $PY $R6/bin/fnirs_datescan.py $T > $RG/datescan.log 2>&1
+  $PY $RELEASE_ROOT/bin/fnirs_datescan.py $T > $RG/datescan.log 2>&1
   DS=$(grep -o "DATESCAN hits=[0-9]*" $RG/datescan.log | cut -d= -f2); EB=$(grep -o "edf_bad=[0-9]*" $RG/datescan.log | cut -d= -f2)
   say "datescan: $(tail -1 $RG/datescan.log)"
   say "gate: deno_errors=$NERR codes=$(cut -c1-300 $RG/codes.txt) nemar_validate_rc=$NVRC privacy=${PF:-none} privacy_bin=${PB:-none} matstr=$MS readback=$RT"
@@ -122,7 +122,7 @@ say "tree files=$NF bytes=$SZ"
 # ---- duplicate check
 if [ $RESUME = 0 ]; then
 DUP=$D/dupcheck.txt; : > $DUP
-for f in $ROOT<PATH_TO_WORK>/*/NEMAR_ID $ROOT<PATH_TO_WORK>/*/*/NEMAR_ID $R6<PATH_TO_WORK>/*/NEMAR_ID; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
+for f in $ROOT<PATH_TO_WORK>/*/NEMAR_ID $ROOT<PATH_TO_WORK>/*/*/NEMAR_ID $RELEASE_ROOT<PATH_TO_WORK>/*/NEMAR_ID; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
   for s in "${TERMS[@]:0:3}"; do grep -qs -F "$s" $dd/bids/README $dd/bids/dataset_description.json && echo "WORKDIR_HIT $dd $(cat $f) term=$s" >> $DUP; done; done
 $PY - $D/nemar_api_datasets.json <<'PYX' || true
 import json,sys,time,urllib.request
@@ -264,13 +264,13 @@ say "anonymous github.com/nemarDatasets/$NM http=$GHA"
 [ "$GHA" = 404 ] || { say "DEP_FAIL anonymous github page http=$GHA"; exit 7; }
 echo "$(date -u +%FT%TZ) $NM head=$HEAD remote_main=$RMAIN annexed=$NA $S3R sha256_readback=$RBV/$NA private=true tags=0 releases=0 publish=none anon_github=404" > $W/VERIFY_OK
 say "DEP_DONE $NM $HEAD"
-EV=$R6/events; mkdir -p $EV
+EV=$RELEASE_ROOT/events; mkdir -p $EV
 [ -e $EV/$SHORT.VERIFY_OK ] || { echo "$ID $NM $HEAD VERIFY_OK $(date -u +%FT%TZ)" > $EV/$SHORT.VERIFY_OK.tmp && mv $EV/$SHORT.VERIFY_OK.tmp $EV/$SHORT.VERIFY_OK; }
 
 # enrich lane (dataset curation team during curation): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
 # code, review, gate), sourcedata/paper/ (OA PDF when the licence allows it) and code/qc/ (unit + channel checks) as version
 # 1.0.1, with all enrich gates (post_deposit_enrich.sh -> qc, paper, enrich_one.sh). NO_ENRICH=1 skips it.
-if [ "${NO_ENRICH:-0}" != 1 ] && [ -s $R6/enrich/CURRENT_SNAP ]; then
-  PE=$(cat $R6/enrich/CURRENT_SNAP)/scripts/fnirs_enrich_bin/post_deposit_enrich.sh
+if [ "${NO_ENRICH:-0}" != 1 ] && [ -s $RELEASE_ROOT/enrich/CURRENT_SNAP ]; then
+  PE=$(cat $RELEASE_ROOT/enrich/CURRENT_SNAP)/scripts/fnirs_enrich_bin/post_deposit_enrich.sh
   if [ -e "$PE" ]; then bash "$PE" $ID > $D/post_enrich.log 2>&1; say "post-deposit enrich: $(tail -1 $D/post_enrich.log | cut -c1-240)"; fi
 fi

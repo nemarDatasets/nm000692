@@ -1,4 +1,4 @@
-"""Shared helpers for the conversion_support lane (Voyager Jobs only; stdlib only).
+"""Shared helpers for the conversion_support lane (conversion jobs only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
   (<PATH_TO_WORK>/cache, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
@@ -23,7 +23,7 @@ import urllib.request
 UA = 'eegdash-conversion_support/0.1 (mailto:maintainer@example.invalid)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '<PATH_TO_DATA>/conversion_support-20261103')
+SOURCE_ROOT = os.environ.get('SOURCE_ROOT', '<PATH_TO_DATA>/conversion_support-20261103')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 
@@ -174,7 +174,7 @@ class Publisher:
                 if fn.endswith('.json.gz') and fn not in self.cache_seen:
                     new.append(os.path.join(root, fn))
         if new:
-            cdir = os.path.join(R5, 'cache')
+            cdir = os.path.join(SOURCE_ROOT, 'cache')
             os.makedirs(cdir, exist_ok=True)
             self.n += 1
             dst = os.path.join(cdir, f'{JOB}-{self.n:04d}.tar')
@@ -190,7 +190,7 @@ class Publisher:
 
 def restore_cache(prefixes=()):
     """Unpack earlier published cache tars (optionally only those whose name starts with a prefix)."""
-    cdir = os.path.join(R5, 'cache')
+    cdir = os.path.join(SOURCE_ROOT, 'cache')
     if not os.path.isdir(cdir):
         return 0
     n = 0

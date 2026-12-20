@@ -45,10 +45,10 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-R5 = '<PATH_TO_DATA>/conversion_support-20261103'
-R6 = '<PATH_TO_DATA>/bids_nirs_conversion-20261104'
-CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
-RECDIR = f'{R5}/census/measure3/rec'
+SOURCE_ROOT = '<PATH_TO_DATA>/conversion_support-20261103'
+RELEASE_ROOT = '<PATH_TO_DATA>/bids_nirs_conversion-20261104'
+CENSUS = f'{SOURCE_ROOT}/census/fnirs_datasets_papers.csv'
+RECDIR = f'{SOURCE_ROOT}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
 ENRICH_VERSION = 'enrich-1'
 
@@ -425,7 +425,7 @@ def screen_file(path, rel, tokens):
 
 # ---------------------------------------------------------------- helpers
 def load_plan(pid):
-    for r in csv.DictReader(open(f'{R6}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
+    for r in csv.DictReader(open(f'{RELEASE_ROOT}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
         if r['id'] == pid:
             return r
     raise KeyError(pid)
@@ -512,7 +512,7 @@ def screen_code(text, tokens):
 # ---------------------------------------------------------------- prepare
 def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, review_dir=None):
     t0 = time.time()
-    W = f'{R6}<PATH_TO_WORK>/{pid}'
+    W = f'{RELEASE_ROOT}<PATH_TO_WORK>/{pid}'
     tree = tree or f'{W}/bids'
     plan = load_plan(pid)
     row = load_row(plan['cid'])
@@ -624,7 +624,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     wfile(files_dir, 'sourcedata/LICENCE-source.txt', '\n'.join(lic) + '\n')
     # ---- paper
     paper = {'decision': 'not_resolved'}
-    pdir = os.path.join(papers_dir or f'{R6}/enrich/papers', pid)
+    pdir = os.path.join(papers_dir or f'{RELEASE_ROOT}/enrich/papers', pid)
     try:
         paper = json.load(open(os.path.join(pdir, 'decision.json')))
     except (OSError, ValueError):
@@ -680,7 +680,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                f'). Citation: {paper.get("title") or ""}, {paper.get("journal") or ""} {paper.get("year") or ""}, https://doi.org/{paper["paper_doi"]}.', '']
     wfile(files_dir, 'sourcedata/README', '\n'.join(sr) + '\n')
     # ---- code/
-    snap = f'{R6}/code/{conv_commit}/scripts'
+    snap = f'{RELEASE_ROOT}/code/{conv_commit}/scripts'
     code_files = []
     if os.path.isdir(snap):
         for sub in ('fnirs_bids', 'conversion_support'):
@@ -693,12 +693,12 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     else:
         rep['converter_snapshot'] = None
     for b in ('convert_gate.sh', 'runner.sh', 'fnirs_datescan.py', 'loadcheck.py', 'fnirs_deposit.sh'):
-        if os.path.exists(f'{R6}/bin/{b}'):
-            code_files.append((f'code/pipeline/{b}', f'{R6}/bin/{b}'))
+        if os.path.exists(f'{RELEASE_ROOT}/bin/{b}'):
+            code_files.append((f'code/pipeline/{b}', f'{RELEASE_ROOT}/bin/{b}'))
     for b in ('qc.py', 'enrich.py', 'enrich_paper.py'):
         code_files.append((f'code/pipeline/{b}', os.path.join(HERE, b)))
     # review + verification + gate
-    rv = review_dir or f'{R6}/reviews'
+    rv = review_dir or f'{RELEASE_ROOT}/reviews'
     for p in sorted(glob.glob(f'{rv}/{pid}.md') + glob.glob(f'{rv}/verify/*{pid}*') + glob.glob(f'{rv}/*/{pid}.md')):
         code_files.append((f'code/review/{os.path.relpath(p, rv).replace(os.sep, "__")}', p))
     for b in ('gate_report.json', 'conversion_report.json', 'validator.json', 'subject_mapping.tsv'):
@@ -707,7 +707,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     for b in ('REVIEW_PASS', 'GATE', 'VERIFY_OK'):
         if os.path.exists(f'{W}/{b}'):
             code_files.append((f'code/review/{b}.txt', f'{W}/{b}'))
-    lc = f'{R6}/loadcheck/{pid}.json'
+    lc = f'{RELEASE_ROOT}/loadcheck/{pid}.json'
     if os.path.exists(lc):
         code_files.append(('code/review/loadcheck.json', lc))
     # census + plan inputs of this dataset (for run.sh)
@@ -723,11 +723,11 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     wfile(files_dir, 'code/conversion/inputs/census_row.json', json.dumps(row, indent=1))
     wfile(files_dir, 'code/conversion/run.sh', RUN_SH.format(pid=pid, commit=conv_commit, srcname=srcname, src=src))
     wfile(files_dir, 'code/conversion/reproduce.py', REPRODUCE_PY)
-    req = f'{R6}/enrich/requirements.txt'
+    req = f'{RELEASE_ROOT}/enrich/requirements.txt'
     if os.path.exists(req):
         code_files.append(('code/conversion/requirements.txt', req))
     # qc
-    qd = qc_dir or f'{R6}/qc/ds/{pid}'
+    qd = qc_dir or f'{RELEASE_ROOT}/qc/ds/{pid}'
     for b in ('units.json', 'channels.json', 'recordings.tsv', 'channels_distribution.png', 'channels_quality.png', 'channels_sd_heatmap.png'):
         if os.path.exists(os.path.join(qd, b)):
             code_files.append((f'code/qc/{b}', os.path.join(qd, b)))
@@ -873,7 +873,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     return rep
 
 
-NAMES = f'{R6}/names/names.tsv'
+NAMES = f'{RELEASE_ROOT}/names/names.tsv'
 
 
 def lookup_name(pid):
