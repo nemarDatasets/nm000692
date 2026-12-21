@@ -1,4 +1,4 @@
-"""Open-access paper PDF for a dataset deposit (enrich lane, dataset curation team during curation).
+"""Open-access paper PDF for a dataset deposit (enrichment pass, dataset curation team during curation).
 
 For each dataset id: the top paper link of census/paper_links.csv with confidence confirmed or probable. Its OA locations
 are read from Europe PMC (REST core: license, PMCID) and OpenAlex (oa_locations: license, version, pdf_url). A PDF is

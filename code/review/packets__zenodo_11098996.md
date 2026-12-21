@@ -108,10 +108,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (bids-conversion, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
-      "CodeURL": "https://github.com/dataset-maintainer/ieeg-discovery-agent/tree/bids_nirs_conversion/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/dataset-maintainer/bids-conversion/tree/bids_nirs_conversion/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR copy"
     }
   ],
   "SourceDatasets": [
@@ -169,11 +169,11 @@ sub-30
 ```
 # Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity (fNIRS)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-This dataset characterizes changes in the prefrontal cortex (PFC) before, during and after Yoga Asana (physical postures) with the mobile neuroimaging technique of functional near-infrared spectroscopy (fNIRS). Measurements were conducted with twenty-seven healthy adults executing four basic Asanas [...]
+This dataset characterizes changes in the prefrontal cortex (PFC) before, during and after Yoga Asana (physical postures) with the mobile neuroimaging technique of functional near-infrared spectroscopy (fNIRS). Measurements were conducted with twenty-seven healthy adults executing four basic Asanas ...
 
 ## Source
 
