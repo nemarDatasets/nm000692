@@ -5,7 +5,7 @@ read EDF headers (patient, recording, startdate) and BrainVision .vmrk 'New Segm
 only file, pattern name and count.  Usage: pipeline-staged_datescan.py <tree> [--files listfile]
 Prints DATESCAN hits=<n> files=<m> edf_bad=<k> and exits 0.
 Allowlist (exact literal only, no pattern widening): the campaign directory name 'nemar_conversion-20261005' (our packaging text in
-nm000516/nm000470 provenance lines; not a recording or personal date) is blanked before matching (pipeline-staged restart, during curation)."""
+prior datasets provenance lines; not a recording or personal date) is blanked before matching (pipeline-staged restart, during curation)."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, "<PATH_TO_DATA>/nemar_conversion-20261005/harness")
@@ -56,7 +56,7 @@ for p in walk():
     ntext += 1
     t = open(p, "rb").read().decode("utf-8", "replace")
     t = t.replace("nemar_conversion-20261005", "nemar_conversion-CAMPAIGN")
-    # fNIRS lane (0during curation): numeric TSV cells (onsets/durations like 58.20800931) are not dates; DOIs carry posting dates
+    # fNIRS conversion batch (0during curation): numeric TSV cells (onsets/durations like 58.20800931) are not dates; DOIs carry posting dates
     if p.endswith(".tsv"):
         t = "\n".join("\t".join("" if re.fullmatch(r"[-+]?\d+(\.\d+)?([eE][-+]?\d+)?", c.strip()) else c for c in l.split("\t")) for l in t.splitlines())
     t = re.sub(r"\b10\.\d{4,9}/[^\s\"'<>]+", " ", t)

@@ -110,7 +110,7 @@
     {
       "Name": "fnirs_bids converter (bids-conversion, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
-      "CodeURL": "https://github.com/dataset-maintainer/bids-conversion/tree/bids_nirs_conversion/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/maintainer/bids-conversion/tree/bids_nirs_conversion/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR copy"
     }
   ],

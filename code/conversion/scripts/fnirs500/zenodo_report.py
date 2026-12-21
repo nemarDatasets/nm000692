@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import read_jsonl  # noqa: E402
 
 SOURCE_ROOT = sys.argv[1]
-R = '<PATH_TO_DATA>/fnirs-discovery-20261103'
+R = '<PATH_TO_DATA>/fnirs_tools'
 recs = {}
 for fn in ('records.jsonl', 'records2.jsonl'):
     for r in read_jsonl(f'{SOURCE_ROOT}/zenodo/harvest/{fn}'):
