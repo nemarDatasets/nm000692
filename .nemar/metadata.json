@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
-  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing Yoga Asana and resting-state tasks, converted to BIDS-NIRS from a public Zenodo release. The dataset contains 80 SNIRF recordings with 48 channels at 757 and 843 nm, along with event markers. It supports investigation of how yoga asana practice changes prefrontal cortex activity and resting-state functional connectivity.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors (48 channels, 24 source-detector pairs) at 757 and 843 nm, sampled at 25 or 50 Hz. Recordings cover Asana and resting-state tasks, with events labeled A, B, C and D. Raw intensity signals were preserved without filtering, resampling or rescaling.",
+  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing Yoga Asana and resting-state tasks, used to examine prefrontal cortex activity and resting-state functional connectivity. The dataset is a BIDS-NIRS conversion of a Zenodo release and contains 80 SNIRF recordings with 48 channels at 757 and 843 nm, along with event markers.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors (48 channels, 24 source-detector pairs) at 757 and 843 nm, sampled at 25 or 50 Hz. Raw intensity signals were preserved without filtering, resampling, or rescaling. Recordings cover Asana and Rest tasks with stimulus markers A, B, C and D.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -98,5 +98,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b80df8c72d21ac231dec2754da8ab4e44d369c31501f1243d49fb3036bba9817"
+  "source_hash": "d89d1f721febf44b2fd8682eaa452ae7bd839953f36f9d999bb560ed6c6d663d"
 }
