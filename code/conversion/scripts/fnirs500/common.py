@@ -20,7 +20,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-conversion_support/0.1 (mailto:maintainer@example.invalid)'
+UA = 'eegdash-conversion_support/0.1'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
 SOURCE_ROOT = os.environ.get('SOURCE_ROOT', '<PATH_TO_DATA>/conversion_support-20261103')
