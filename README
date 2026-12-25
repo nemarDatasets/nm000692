@@ -1,5 +1,7 @@
 # Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 This BIDS-NIRS conversion contains continuous-wave fNIRS recordings from 27 healthy adults during Yoga Asana and resting-state tasks. It preserves the released signal values, sampling rates, channel lists, and event markers.
 
 ## Citation and source

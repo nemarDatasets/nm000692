@@ -1,4 +1,5 @@
 1.0.14	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Reconciled README, sourcedata/README, and CHANGES with the files and measurements present on disk: 27 subjects, no sessions, 80 recordings, 48 channels in every recording, and sampling rates of 25.0 Hz for 50 recordings and 50.0 Hz for 30 recordings.
 	- Removed duplicated and stale README prose, added an accurate Directory layout, and described omitted upstream materials without presenting them as repository paths.
 	- Scrubbed workstation paths, personal identities and emails, worker labels, internal pipeline names, and retrieval metadata from code/, sourcedata text files, and review documentation; retained relative paths and neutral technical descriptions.
