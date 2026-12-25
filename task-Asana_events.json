@@ -8,7 +8,13 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Yoga posture marker as stored in the SNIRF stim groups; meanings are given in the Zenodo record.",
+    "Levels": {
+      "A": "Posture A (Tadasana)",
+      "B": "Posture B (Uttanasana)",
+      "C": "Posture C (Adho Mukah Svasana)",
+      "D": "Posture D (Urdhva Muka Svasana)"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

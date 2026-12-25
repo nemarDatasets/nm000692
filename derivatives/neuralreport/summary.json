@@ -7,7 +7,7 @@
   "wrapper_class": "BidsFnirs",
   "tier": "light",
   "neuralreport_mode": "fnirs_toml_qc",
-  "route_note": "routed stimulus extractor unavailable (SpacyEmbedding requires optional package 'spacy' (not installed in .venv-neuroai)); falling back to metadata+timeline QC",
+  "route_note": "routed stimulus extractor unavailable (SpacyEmbedding requires optional package 'spacy' (not installed)); falling back to metadata+timeline QC",
   "n_subjects": 27,
   "n_recordings": 80,
   "n_recordings_discovered": 80,
@@ -250,8 +250,6 @@
         "config": 0.005093693733215332,
         "runtime": 0.0001335740089416504
       },
-      "slurm_jobs": {},
-      "slurm_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
