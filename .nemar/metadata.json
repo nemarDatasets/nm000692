@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
-  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing Yoga Asana and resting-state tasks, used to examine prefrontal cortex activity and resting-state functional connectivity. The dataset is a BIDS-NIRS conversion of a Zenodo release and contains 80 SNIRF recordings with 48 channels at 757 and 843 nm, along with event markers.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors (48 channels, 24 source-detector pairs) at 757 and 843 nm, sampled at 25 or 50 Hz. Raw intensity signals were preserved without filtering, resampling, or rescaling. Recordings cover Asana and Rest tasks with stimulus markers A, B, C and D.",
+  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing Yoga Asana and resting-state tasks, converted to BIDS-NIRS. The dataset supports investigation of how yoga postures affect prefrontal cortex activity and resting-state functional connectivity. It includes 80 SNIRF recordings with 48 channels at 757 and 843 nm, along with event markers.",
+  "methods_description": "Continuous-wave fNIRS with 10 sources, 8 detectors and 48 channels (24 source-detector pairs) at 757 and 843 nm, sampled at 25 or 50 Hz. Raw intensity signals were stored in SNIRF format with events labeled A-D, recorded during Asana and Rest tasks. Experimental procedures were approved by the CIACYT ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,10 +51,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "resting state"
+      "term": "resting-state functional connectivity"
     },
     {
-      "term": "functional connectivity"
+      "term": "Asana"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -92,11 +95,12 @@
     ".json",
     ".md",
     ".py",
+    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "d89d1f721febf44b2fd8682eaa452ae7bd839953f36f9d999bb560ed6c6d663d"
+  "source_hash": "e3448f2b682d54c8584c7fc8ad76db0b7b875fe2532048aaa2f4a5fba470599a"
 }
