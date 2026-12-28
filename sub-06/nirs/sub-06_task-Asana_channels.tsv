@@ -19,7 +19,7 @@ S7_D6 757	NIRSCWAMPLITUDE	S7	D6	757.0	n/a	good	n/a
 S8_D6 757	NIRSCWAMPLITUDE	S8	D6	757.0	n/a	good	n/a
 S9_D6 757	NIRSCWAMPLITUDE	S9	D6	757.0	n/a	good	n/a
 S6_D7 757	NIRSCWAMPLITUDE	S6	D7	757.0	n/a	good	n/a
-S8_D7 757	NIRSCWAMPLITUDE	S8	D7	757.0	n/a	bad	No usable light (median intensity 0.37% and variation 0.59% of the median channel)
+S8_D7 757	NIRSCWAMPLITUDE	S8	D7	757.0	n/a	bad	No usable light: below 1% of the typical light for 100.0% of the recording, no heartbeat visible
 S8_D8 757	NIRSCWAMPLITUDE	S8	D8	757.0	n/a	good	n/a
 S9_D8 757	NIRSCWAMPLITUDE	S9	D8	757.0	n/a	good	n/a
 S10_D8 757	NIRSCWAMPLITUDE	S10	D8	757.0	n/a	good	n/a

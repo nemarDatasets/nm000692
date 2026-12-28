@@ -1,5 +1,5 @@
 1.0.15	2026-12-25
-	- Channel tables: marked 26 channels bad, 8 without usable light and 18 saturated for at least half of the recording. README: new section Channel quality with the measures and the channels to check. No recording changed.
+	- Channel tables: marked 24 channels bad, each for at least half of the recording: 6 dark without a visible heartbeat and 18 saturated. README: new section Channel quality with the rule, its limits and the channels to check. No recording changed.
 	- README, code/README: statements about the removed source files now match the current tree; source, ethics and directory layout sections updated.
 	- task-Asana_events.json: added the posture names of markers A to D as given in the Zenodo record.
 	- participants.json: corrected the description of the participant label.
