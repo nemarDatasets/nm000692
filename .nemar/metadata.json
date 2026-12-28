@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
-  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing yoga asana postures and resting-state tasks, converted to BIDS-NIRS from a public Zenodo release. Recordings use 10 sources and 8 detectors (48 channels) at 757 and 843 nm, with event markers for four asana postures. The data support investigation of prefrontal cortex activity and resting-state functional connectivity changes associated with yoga practice.",
-  "methods_description": "Continuous-wave fNIRS with 10 sources, 8 detectors and 48 channels (24 source-detector pairs) at 757 and 843 nm, sampled at 25 or 50 Hz. Participants performed Asana postures (Tadasana, Uttanasana, Adho Mukha Svasana, Urdhva Mukha Svasana) and resting-state tasks. Raw intensity signals were preserved without filtering or resampling, with channel quality flagged by saturation and dark-channel heartbeat tests.",
+  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing a sequence of yoga asana postures and resting-state conditions. Data were acquired with a 48-channel system (10 sources, 8 detectors, 757 and 843 nm) and converted to BIDS-NIRS format from the original Zenodo release. The dataset supports investigation of prefrontal cortex activity and resting-state functional connectivity changes associated with yoga practice.",
+  "methods_description": "Continuous-wave fNIRS with 10 sources and 8 detectors (48 channels, 24 source-detector pairs) at 757 and 843 nm, sampled at 25 or 50 Hz. Participants performed Asana and Rest tasks; events A-D mark the four yoga postures (Tadasana, Uttanasana, Adho Mukah Svasana, Urdhva Muka Svasana). Recordings are raw intensity signals stored as SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,24 +43,18 @@
       "term": "fNIRS"
     },
     {
+      "term": "yoga"
+    },
+    {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "Yoga",
-      "subject_scheme": "MeSH"
+      "term": "resting state"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013234"
-    },
-    {
-      "term": "resting-state functional connectivity"
-    },
-    {
-      "term": "asana"
+      "term": "functional connectivity"
     },
     {
       "term": "BIDS-NIRS"
@@ -107,5 +101,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2f01256d2cce861be16f427baf561920214fe42777df280059c4d2ab2c208910"
+  "source_hash": "ba0ac55cd316f60eb06cfa07ee6a9604eadc844f23a928fd75bcacef6ede1055"
 }
