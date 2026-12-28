@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yoga Asana Increases Pre-Frontal Cortex Activity and Reduces Resting State Functional Connectivity",
-  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing yoga asana postures and resting-state tasks, converted to BIDS-NIRS from a public Zenodo release. Recordings cover 48 channels (10 sources, 8 detectors) at 757 and 843 nm, with event markers for four yoga postures. The data were collected to examine how yoga asana affects prefrontal cortex activity and resting-state functional connectivity.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors (48 channels, 24 source-detector pairs) at 757 and 843 nm, sampled at 25 or 50 Hz. Participants performed four yoga asana postures (Tadasana, Uttanasana, Adho Mukha Svanasana, Urdhva Mukha Svanasana) and resting-state tasks. Raw intensity signals were preserved without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings from 27 healthy adults performing a sequence of yoga asana postures and resting-state tasks, converted to BIDS-NIRS from a public Zenodo release. Data include 80 SNIRF recordings with 48 channels (10 sources, 8 detectors, 757 and 843 nm) and event markers for four postures. The dataset supports investigation of prefrontal cortex activity and resting-state functional connectivity changes associated with yoga practice.",
+  "methods_description": "Continuous-wave fNIRS with 10 sources and 8 detectors forming 24 source-detector pairs (48 channels) at 757 and 843 nm, sampled at 25 or 50 Hz. Participants performed four yoga asana postures (Tadasana, Uttanasana, Adho Mukha Svanasana, Urdhva Mukha Svanasana) and resting-state tasks. Raw intensity signals were preserved without filtering or resampling during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -59,7 +59,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "asana"
     }
   ],
   "related_identifiers": [
@@ -90,19 +90,18 @@
     "nirs"
   ],
   "sizes": [
-    "2.89 GB (163 files)"
+    "1.19 GB (81 files)"
   ],
   "formats": [
     ".html",
     ".json",
     ".md",
     ".py",
-    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "a589eb0e128b01cc8eafb45839ad7d055070473d251cce57e21ea78bc849edbc"
+  "source_hash": "c514967a7c7ea1836b1848a8b3afeae71c50e85607f6911892445358f929d53f"
 }
